@@ -84,11 +84,11 @@
     "async-mutex": "^0.4.1",
     "ava": "^6.1.2",
     "buffer": "^6.0.3",
-    "bun": "^1.1.18",
+    "bun": "^1.1.40",
     "concurrently": "^8.2.2",
     "http-server": "^14.1.1",
     "pg-protocol": "^1.6.1",
-    "playwright": "^1.42.1",
+    "playwright": "^1.55.1",
     "serve": "^14.2.3",
     "tinytar": "^0.1.0"
   },
